@@ -8,3 +8,6 @@ export const getRandomWord = async () => {
   const { word } = await res.json()
   return word.toLowerCase()
 }
+
+
+

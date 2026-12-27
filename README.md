@@ -1,32 +1,21 @@
-# React + TypeScript + Vite
+# Hangman
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A clone of the classic Hangman word-guessing game, built with React and TypeScript.
 
-Currently, two official plugins are available:
+## What is Hangman?
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Hangman is a word-guessing game where you have to guess a hidden word one letter at a time.
 
-## React Compiler
+This game fetches a random word using the WordGameDB API (`src/api/randomWord.ts`). You get an on-screen keyboard to make your guesses, along with a hangman drawing that updates as you play.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Correctly guessed letters turn blue.
+- Incorrectly guessed letters become disabled so you can't guess them again.
+- Your guessed letters are displayed as you play.
 
-## Expanding the Oxlint configuration
+## How to Play
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+[Play Hangman](https://hangman.avyukt.cyou/)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+1. Open the game.
+2. Guess letters using the on-screen keyboard.
+3. Try to figure out the hidden word!
