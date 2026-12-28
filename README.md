@@ -1,14 +1,14 @@
 # Hangman
 
-A browser-based Hangman game built with React and TypeScript. It's the classic word-guessing game where you try to figure out a hidden word, one letter at a time, before you run out of guesses.
+A web version of classic game Hangman 
 
 ## Description
 
-I built this as my take on the classic Hangman game. Each round gives you a random word, and your job is to guess it by selecting letters from the on-screen keyboard.
+in this game, you get 6 try to guess a word if the letter is not correct the hangman gets a new body part, if the letter you guessed is 
+a right letter, if the word to guess contains the letter the body part will not come to retry you can refresh or click or play again button
 
-Every wrong guess updates the hangman drawing, while correctly guessed letters appear in their positions in the word. Already-guessed letters get disabled, so you can keep track of your attempts as you play.
 
-The words are fetched from the [WordGameDB API](https://www.wordgamedb.com/).
+the words are fetched from the [WordGameDB API](https://www.wordgamedb.com/).
 
 **Live website:** https://hangman.avyukt.cyou/
 
@@ -23,8 +23,8 @@ The words are fetched from the [WordGameDB API](https://www.wordgamedb.com/).
 
 - Node.js
 - npm
-- A modern web browser
-- Internet connection (to fetch random words from the API)
+- typescript
+- react
 
 ### Installing
 
@@ -70,4 +70,4 @@ For other issues, make sure Node.js is installed and that you've run `npm instal
 
 ## License
 
-No license has been specified for this project yet.
+none
